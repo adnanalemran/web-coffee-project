@@ -10,7 +10,7 @@ const SignUp = () => {
     const password = form.password.value;
     console.log(email, password);
 
-    //firebase create user 
+    //firebase create user  
     createUser(email, password)
       .then((result) => {
         console.log(result.user);
